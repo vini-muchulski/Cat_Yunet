@@ -1,0 +1,14 @@
+# Dataset (baixado via cat-dataset/cat-dataset-kaggle.ipynb)
+cat-dataset/kaggle-cat-dataset/
+cat-dataset/cat-labels/
+
+# Ambiente virtual
+inference-teste/venv/
+
+# Repositório externo de referência (contém .git próprio)
+libfacedetection.train/
+
+# Cache Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
